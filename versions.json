@@ -1,0 +1,1382 @@
+[
+  {
+    "version": "3.31.0",
+    "buildNumber": 48,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Cải tiến toàn diện giao diện và cách chơi cho Cờ Thú Úp 4x4 & Rút Gỗ Thăng Bằng (Jenga 3D)",
+    "releaseDate": "2026-12-01",
+    "releaseNotes": [
+      "1. Cải tiến toàn diện Cờ Thú sang lối chơi Cờ Thú Úp 4x4 phong cách hoạt hình tươi sáng: dựng bàn cờ thảo nguyên 4x4 gồm 16 ô úp [?] (8 Phe Xanh + 8 Phe Đỏ) nối đường đất, vẽ vector hoạt hình 8 loài thú kèm khung cảnh rừng xanh, thêm dải chuỗi thức ăn (Voi > Sư tử > Hổ > Báo > Sói > Cáo > Mèo > Chuột, Chuột ăn Voi, cùng cấp tự hủy), đồng hồ đếm ngược 60s mỗi lượt, banner trượt báo đổi lượt, hiệu ứng lật thẻ 3D/di chuyển/va chạm, nút Đầu hàng, 4 nút biểu cảm nhanh (😍, 😱, 😭, 😡), hỗ trợ song ngữ, Bot AI, Online đồng bộ seed và tương thích xem lại cả ván 4x4 mới lẫn 9x7 cũ.",
+      "2. Nâng cấp toàn diện Rút Gỗ Thăng Bằng (Jenga 3D): đổi sang nền xanh ngọc tối giản kèm bóng đổ sàn đồng nhất và khối gỗ 3D giữ đầy đủ ánh sáng các mặt bên khi xoay 360°",
+      "bổ sung bộ chọn độ cao tháp (9, 12, 15, 18 tầng) ngay tại màn hình chờ trước khi chơi lẫn trong game",
+      "hỗ trợ kéo rút thanh gỗ tự do theo cả 2 chiều ngang/dọc trong mặt phẳng tầng (thanh rút ra rơi xuống sàn) và hiệu ứng vật lý tháp nghiêng chậm đúng hướng lệch trọng tâm trước khi đổ sập ở chế độ 1 Người sinh tồn, 2 Người và Đấu Máy."
+    ],
+    "apkFileName": "GGame-v3.31.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v3.31.0/GGame-v3.31.0.apk",
+    "fileSize": "89.7 MB",
+    "isLatest": true,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 3.31.0",
+      "timestamp": 1796137785626,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "3.30.1",
+    "buildNumber": 47,
+    "type": "nhỏ",
+    "typeName": "Bản Cập Nhật Nhỏ",
+    "title": "Cập Nhật GGame: Cải tiến toàn diện giao diện và cách chơi cho Cờ Thú Úp 4x4 & Rút Gỗ Thăng Bằng (Jenga 3D)",
+    "releaseDate": "2026-11-29",
+    "releaseNotes": [
+      "1. Cải tiến toàn diện Cờ Thú sang lối chơi Cờ Thú Úp 4x4 phong cách hoạt hình tươi sáng: dựng bàn cờ thảo nguyên 4x4 gồm 16 ô úp [?] (8 Phe Xanh + 8 Phe Đỏ) nối đường đất, vẽ vector hoạt hình 8 loài thú kèm khung cảnh rừng xanh, thêm dải chuỗi thức ăn (Voi > Sư tử > Hổ > Báo > Sói > Cáo > Mèo > Chuột, Chuột ăn Voi, cùng cấp tự hủy), đồng hồ đếm ngược 60s mỗi lượt, banner trượt báo đổi lượt, hiệu ứng lật thẻ 3D/di chuyển/va chạm, nút Đầu hàng, 4 nút biểu cảm nhanh (😍, 😱, 😭, 😡), hỗ trợ song ngữ, Bot AI, Online đồng bộ seed và tương thích xem lại cả ván 4x4 mới lẫn 9x7 cũ.",
+      "2. Nâng cấp toàn diện Rút Gỗ Thăng Bằng (Jenga 3D): đổi sang nền xanh ngọc tối giản kèm bóng đổ sàn đồng nhất và khối gỗ 3D giữ đầy đủ ánh sáng các mặt bên khi xoay 360°",
+      "bổ sung bộ chọn độ cao tháp (9, 12, 15, 18 tầng) ngay tại màn hình chờ trước khi chơi lẫn trong game",
+      "hỗ trợ kéo rút thanh gỗ tự do theo cả 2 chiều ngang/dọc trong mặt phẳng tầng (thanh rút ra rơi xuống sàn) và hiệu ứng vật lý tháp nghiêng chậm đúng hướng lệch trọng tâm trước khi đổ sập ở chế độ 1 Người sinh tồn, 2 Người và Đấu Máy."
+    ],
+    "apkFileName": "GGame-v3.30.1.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v3.30.1/GGame-v3.30.1.apk",
+    "fileSize": "89.7 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 3.30.1",
+      "timestamp": 1795924700859,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "3.30.0",
+    "buildNumber": 46,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Tối ưu khả năng chịu tải & Sửa lỗi và hoàn thiện tính",
+    "releaseDate": "2026-11-27",
+    "releaseNotes": [
+      "1. Tối ưu khả năng chịu tải Firebase Spark, nâng cấp Voice P2P tự động & dọn dẹp cấu trúc thư mục gốc",
+      "2. Sửa lỗi và hoàn thiện tính năng Báo cáo lỗi & Đề xuất (hiện đầy đủ nút gửi, mục Tính hiệu quả của đề xuất & Ảnh đính kèm không bắt buộc)",
+      "3. Nâng cấp tab Feedback Admin (Hiển thị Avatar/Ảnh/Chi tiết UID & Cấp độ, Thanh tìm kiếm & Khoảng thời gian, Chế độ 1/2/3 cột gọn như tab Games & Ảnh đính kèm sắc nét)"
+    ],
+    "apkFileName": "GGame-v3.30.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v3.30.0/GGame-v3.30.0.apk",
+    "fileSize": "89.2 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 3.30.0",
+      "timestamp": 1795765661268,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "3.28.0",
+    "buildNumber": 45,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Nâng cấp 5 tính năng: Giao & Nâng cấp Voice Chat trong",
+    "releaseDate": "2026-11-26",
+    "releaseNotes": [
+      "1. Nâng cấp 5 tính năng: Giao diện 4 cột & Nút chỉnh cột Admin Games, Sửa âm thanh GGame Desktop, Cải thiện giao diện Shop trong GG Room, Ghim 5 cuộc hội thoại & Tạo phòng chat nhóm",
+      "2. Nâng cấp Voice Chat trong phòng chờ/trận đấu & Bộ tính năng Cài đặt nhóm chat, Ảnh đại diện nhóm, Menu + và Icon/Emoji nhanh"
+    ],
+    "apkFileName": "GGame-v3.28.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v3.28.0/GGame-v3.28.0.apk",
+    "fileSize": "88.6 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 3.28.0",
+      "timestamp": 1795658624090,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "3.27.0",
+    "buildNumber": 44,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Cân bằng lại mức thưởng Xu & Sửa lỗi & nâng cấp 9 trò",
+    "releaseDate": "2026-11-25",
+    "releaseNotes": [
+      "1. Sửa lỗi & nâng cấp 9 trò chơi: Bầu Cua, Đá Bóng Búng Nắp Chai (Online), Helix Tower, Color Battle, Nhìn Hình Đoán Chữ, Đua Đảo Trọng Lực, Vận Chuyển Tiền, Chọn Màu Khác Biệt và đồng bộ màn hình chờ chọn màn",
+      "2. Nâng cấp 5 trò chơi: Bầu Cua (Online 2-6P + Sổ cược + Hoạt ảnh bát), Helix Tower (500 màn + Sơn văng), Nối Điểm 1 Nét (Tự reset khi hết đường), Vận Chuyển Tiền (Ngân hàng/Kho \\$100/Xe Van), Đua Đảo Trọng Lực (Quét rìa màn hình & Nút 1/4 tròn)"
+    ],
+    "apkFileName": "GGame-v3.27.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v3.27.0/GGame-v3.27.0.apk",
+    "fileSize": "87.8 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 3.27.0",
+      "timestamp": 1795588343798,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "3.21.0",
+    "buildNumber": 43,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Nâng cấp cơ chế Smart & Khắc phục triệt để vấn đề",
+    "releaseDate": "2026-11-12",
+    "releaseNotes": [
+      "1. Nâng cấp cơ chế Smart Auto-Update và chống Cache cho GGame Desktop (Laptop)",
+      "2. Khắc phục triệt để vấn đề chơi các trò chơi có chế độ xoay ngang màn hình trên GGame Desktop (Laptop)",
+      "3. Nâng cấp 4 trò chơi: Tetris, Bắt Cánh Cụt, Thợ Nối Ống Nước (300 màn) và Cờ Rắn Leo Thang"
+    ],
+    "apkFileName": "GGame-v3.21.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v3.21.0/GGame-v3.21.0.apk",
+    "fileSize": "86.5 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 3.21.0",
+      "timestamp": 1794492215015,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "3.12.0",
+    "buildNumber": 42,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Nâng cấp bộ 9 tính năng Minigames: Uno, Domino ngang fitted, Pacman D-pad, Dò mìn giữ cắm cờ, Mở rộng 200 màn, Chém hoa quả 5 tim, Nối từ ngữ nghĩa thực, Ghép chữ bí ẩn từ phụ +10 xu, Fruit Merge tăng độ khó",
+    "releaseDate": "2026-11-10",
+    "releaseNotes": [
+      "1. Uno: Giao diện chọn số lượng người chơi trước đó dùng dạng thanh trượt bot không đồng nhất với phong cách thẻ bài chọn 2-3-4 người chơi của Domino.",
+      "2. Domino: Màn hình trước đó ở dạng dọc, dây quân domino trải dài vượt màn hình đòi hỏi người chơi phải vuốt ngang liên tục",
+      "nút bấm chọn \"Đầu Trái / Đầu Phải\" rườm rà chiếm diện tích phía dưới thay vì cho phép tương tác trực tiếp lên đầu dây cờ.",
+      "3. Pacman: Trò chơi gặp lỗi đóng băng toàn bộ 4 bóng ma tại ô xuất phát do kiểm tra vị trí snapped liên tục tick frame",
+      "ngõ thoát khỏi nhà ma bị tường bịt kín tại hàng 4 cột 7",
+      "đồng thời thiếu cụm phím điều hướng ảo 4 hướng khiến việc thao tác quẹt cảm ứng dễ bị lỡ ngã rẽ.",
+      "4. Dò mìn (Minesweeper): Tab chuyển đổi chế độ (\"Mở Ô\" / \"Cắm Cờ\") gây vướng víu và làm chậm nhịp chơi",
+      "cơ chế cắm cờ chưa phân tách giữa thao tác bấm nhanh (đào) và nhấn giữ (hiện nút cắm/bỏ cờ).",
+      "5. Bộ 5 trò chơi cần mở rộng màn: Ghép chữ bí ẩn (word_cross), Ghép thú (pikachu_connect), Mini golf (mini_golf), Solitaire (solitaire), và Toán học logic (math_puzzle) trước đó bị giới hạn ở 100 màn (hoặc chỉ chia bài ngẫu nhiên 1 ván như Solitaire).",
+      "6. Chém hoa quả (Fruit Ninja): Điều kiện thất bại trước đó chỉ có 3 mạng tim, màn chơi kết thúc quá nhanh khi gặp các đợt trái cây bay dồn dập.",
+      "7. Nối từ (Word Chain): Trong từ điển mở rộng vietnamese_dictionary_data.dart, hơn 1400 mục từ bị gán dữ liệu placeholder hàng loạt kết thúc bằng ['đẹp', 'hoa', 'học', 'người', 'nhân', 'vàng'], dẫn đến việc hệ thống công nhận các cụm từ ghép vô nghĩa (ví dụ: \"ăn đẹp\", \"mụn người\", \"chém hoa\").",
+      "8. Ghép chữ bí ẩn (Word Cross): Các màn trước đó ít dòng giao thoa, độ khó chưa cao",
+      "khi người chơi tìm ra các từ vựng tiếng Anh có nghĩa hợp lệ ghép từ các chữ cái của màn nhưng không nằm trong các ô cần đoán thì chưa có phần thưởng khuyến khích.",
+      "9. Fruit Merge (Hợp nhất hoa quả): Chiều cao ly sân chơi còn dài, quả tích lũy chậm chạm trần",
+      "thời gian thưởng khi hợp nhất quả quá nhiều (+2s cho quả thường, +15s cho dưa hấu) làm giảm tính thử thách và căng thẳng của trò chơi.",
+      "10. Đồng bộ chọn người chơi Uno (game_mode_screen.dart)",
+      "11. Đưa Domino sang màn hình ngang & Tự động co vừa khung hình (domino_screen.dart)",
+      "12. Sửa lỗi Pacman đóng băng ma, mở ngõ nhà ma & Thêm D-pad ảo (pacman_engine.dart, pacman_screen.dart)",
+      "13. Tái thiết kế cơ chế cắm cờ Dò mìn theo cử chỉ (minesweeper_screen.dart)",
+      "14. Mở rộng 200 màn chơi phong phú cho 5 tựa game"
+    ],
+    "apkFileName": "GGame-v3.12.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v3.12.0/GGame-v3.12.0.apk",
+    "fileSize": "80.9 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 3.12.0",
+      "timestamp": 1794293137476,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "3.6.0",
+    "buildNumber": 41,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Thêm công tắc \"Âm thanh trò ch... & Hoàn thiện, nâng cấp đồ...",
+    "releaseDate": "2026-11-06",
+    "releaseNotes": [
+      "1. Thêm công tắc \"Âm thanh trò chơi\", nút chuyển đổi Ngôn ngữ Anh/Việt và sửa lỗi mở Hộp thư đến Gmail khi gửi mã khôi phục",
+      "2. Hoàn thiện, nâng cấp đồ họa và sửa lỗi toàn diện 11 trò chơi theo phản hồi người dùng",
+      "3. Nâng cấp toàn diện & Tối ưu hóa sâu 11 trò chơi theo yêu cầu người dùng"
+    ],
+    "apkFileName": "GGame-v3.6.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v3.6.0/GGame-v3.6.0.apk",
+    "fileSize": "78.4 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 3.6.0",
+      "timestamp": 1793950412101,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "3.3.0",
+    "buildNumber": 40,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Hoàn thiện, nâng cấp đồ họa và s... & Nâng cấp toàn diện & Tối ưu...",
+    "releaseDate": "2026-11-06",
+    "releaseNotes": [
+      "1. Hoàn thiện, nâng cấp đồ họa và sửa lỗi toàn diện 11 trò chơi theo phản hồi người dùng",
+      "2. Nâng cấp toàn diện & Tối ưu hóa sâu 11 trò chơi theo yêu cầu người dùng"
+    ],
+    "apkFileName": "GGame-v3.3.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v3.3.0/GGame-v3.3.0.apk",
+    "fileSize": "77.5 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 3.3.0",
+      "timestamp": 1793937662678,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "3.2.0",
+    "buildNumber": 39,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Mở rộng hệ sinh thái GGame & Nâng cấp toàn diện & Tối ưu",
+    "releaseDate": "2026-11-05",
+    "releaseNotes": [
+      "1. Mở rộng hệ sinh thái GGame từ 44 lên 54 trò chơi với 10 game mới đa dạng thể loại",
+      "2. Nâng cấp toàn diện & Tối ưu hóa sâu 11 trò chơi theo yêu cầu người dùng",
+      "3. Hoàn thiện, nâng cấp đồ họa và sửa lỗi toàn diện 11 trò chơi theo phản hồi người dùng"
+    ],
+    "apkFileName": "GGame-v3.2.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v3.2.0/GGame-v3.2.0.apk",
+    "fileSize": "77.0 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 3.2.0",
+      "timestamp": 1793905401417,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "3.1.0",
+    "buildNumber": 38,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Mở rộng hệ sinh thái GGame & Mở rộng hệ sinh thái GGame",
+    "releaseDate": "2026-11-05",
+    "releaseNotes": [
+      "1. Mở rộng hệ sinh thái GGame từ 44 lên 54 trò chơi với 10 game mới đa dạng thể loại",
+      "2. Mở rộng hệ sinh thái GGame từ 44 lên 54 trò chơi với 10 game mới đa dạng thể loại",
+      "3. Nâng cấp toàn diện & Tối ưu hóa sâu 11 trò chơi theo yêu cầu người dùng"
+    ],
+    "apkFileName": "GGame-v3.1.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v3.1.0/GGame-v3.1.0.apk",
+    "fileSize": "76.7 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 3.1.0",
+      "timestamp": 1793898946000,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "3.0.0",
+    "buildNumber": 37,
+    "type": "lớn",
+    "typeName": "Bản Cập Nhật Lớn",
+    "title": "Cập Nhật GGame: Khắc Phục Toàn Diện & Triệt & Khắc phục triệt để lỗi hoán",
+    "releaseDate": "2026-11-05",
+    "releaseNotes": [
+      "1. Khắc Phục Toàn Diện & Triệt Để Toàn Bộ Các Lỗi Ảnh Hưởng Đến Lối Chơi Online (Bất Đồng Bộ Tiến Độ, Chèn Tài Khoản Lạ, Khóa Tương Tác Khi Tạm Thoát, Sai Lệch Tiến Độ Khi Vào Lại, Lỗi Luân Phiên Lượt Đi)",
+      "2. Khắc phục triệt để lỗi hoán đổi màn hình và đổi bài trên tay khi tạm thoát và vào lại trong Tiến Lên Miền Nam",
+      "3. Khắc phục triệt để lỗi tự động xuất hiện 2 tài khoản lạ (\"Kỳ Thủ\", 2,000 xu, Tân Binh) trong phòng chờ sau khi tạm thoát ván đấu"
+    ],
+    "apkFileName": "GGame-v3.0.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v3.0.0/GGame-v3.0.0.apk",
+    "fileSize": "73.4 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 3.0.0",
+      "timestamp": 1793857419811,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.40.0",
+    "buildNumber": 36,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Bộ 7 Tính Năng & Sửa Lỗi & Sửa Lỗi Chớp Nháy Avatar",
+    "releaseDate": "2026-11-03",
+    "releaseNotes": [
+      "1. Bộ 7 Tính Năng & Sửa Lỗi Online Gaming, Phòng Chờ, Thoát Trận, Đá Phòng & Sudoku (Comprehensive Online Flow, Temp Exit, Kick System & Sudoku Polish)",
+      "2. Sửa Lỗi Chớp Nháy Avatar Online, Nâng Cấp Toàn Diện Music Simulate (5 Nhạc Cụ Mới, 15 Bài Tập Đàn Sáng Phím, Mở Rộng Octave Piano & Responsive Drum Pad) & Vật Lý Bắn Cung Olympic (Trượt Bia Do Lệch Ngắm & Hướng Gió)",
+      "3. Tiến Lên Miền Nam: Cải Tiến Toàn Diện Cơ Chế Trừ Tiền Người Thua Theo Từng Lá Bài & Heo Đen/Đỏ, Cơ Chế Đút 3 Bích Về Cuối Phạt x3, Chiết Khấu Hệ Thống 5% & Hiển Thị Đầy Đủ Bài Thua Trên Cùng 1 Hàng"
+    ],
+    "apkFileName": "GGame-v2.40.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.40.0/GGame-v2.40.0.apk",
+    "fileSize": "73.2 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.40.0",
+      "timestamp": 1793684576953,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.36.0",
+    "buildNumber": 35,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Sửa Lỗi Người Chơi Nhấn Nút \"R... & Tối Ưu Giao Diện Thẻ Phò...",
+    "releaseDate": "2026-10-30",
+    "releaseNotes": [
+      "1. Sửa Lỗi Người Chơi Nhấn Nút \"Rời\" Bị Kẹt Lại Trong Phòng Chờ & Tự Động Đẩy Về Giao Diện Sảnh (Lobby)",
+      "2. Tối Ưu Giao Diện Thẻ Phòng Trong Sảnh (Lobby): Hiển Thị Dòng \"Mức Cược\" Ngang Hàng Với Dòng \"Game\"",
+      "3. Đồng Bộ Giao Diện Khi Host Chưa Chọn Trò, Xử Lý Rời Phòng Thoát Nhanh Cho Host & Bổ Nhiệm Host Mới, Bảo Mật Mã PIN Phòng Riêng Tư Trong Sảnh",
+      "4. Tối Ưu Phòng Chờ & Sảnh Chờ (Lobby): Tự Động Xóa Phòng Khi Host Bị Xóa, Bổ Sung Nút Xóa Phòng Của Host, Sắp Xếp Ưu Tiên Phòng Của Mình Lên Đầu, Hiển Thị Mức Cược & Xem Profile Người Chơi",
+      "5. Sửa Lỗi Hiển Thị Sai Tên Tài Khoản & Avatar (Hiển Thị UID Thay Vì Tên và Avatar) Trong Tab \"User\" Ở Role Admin"
+    ],
+    "apkFileName": "GGame-v2.36.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.36.0/GGame-v2.36.0.apk",
+    "fileSize": "72.9 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.36.0",
+      "timestamp": 1793342087786,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.32.0",
+    "buildNumber": 34,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Tinh Chỉnh Giao Diện Phòng Chờ, Chat Trực Tiếp Trong Trận Đấu Online, Xóa Hoàn Toàn Trò Jenga & Tối Ưu Bắn Cung",
+    "releaseDate": "2026-10-29",
+    "releaseNotes": [
+      "1. Giao diện phòng chờ chiếm nhiều diện tích: Ô chọn trò chơi và ô chọn mức cược hiển thị dạng danh thiếp xếp chồng dọc, đẩy bảng danh sách người chơi xuống thấp. Nút \"Công khai / Riêng tư\" và \"Chia sẻ\" ở AppBar hiển thị dài dòng bằng văn bản, chiếm diện tích của thanh tiêu đề trên màn hình điện thoại nhỏ.",
+      "2. Thiếu tính năng Chat trong trận đấu Online: Khi bắt đầu trận đấu Online, người chơi không thể giao lưu, nhắn tin cho nhau",
+      "trong khi hệ thống đã có phòng chat ở phòng chờ (rooms/$roomId/chat). Khi đối thủ nhắn tin, người chơi đang trong trận không có tín hiệu thông báo trực quan (chấm đỏ nhỏ).",
+      "3. Yêu cầu loại bỏ trò chơi Jenga (Rút Gỗ): Loại bỏ hoàn toàn mã nguồn, logic, cẩm nang, tài nguyên và cấu hình của trò chơi Jenga ra khỏi hệ sinh thái app.",
+      "4. Tối ưu hóa và sửa lỗi trò Bắn Cung (Archery): Trong chế độ bắn cung online, gói tin bắn sendMove thiếu shotNumber và timestamp khiến các phát bắn có cùng góc/lực tạo ra shotId trùng lặp và bị đối thủ bỏ qua (drop gói tin, gây đứng ván đấu). Thanh trạng thái ngang dễ bị tràn điểm ảnh (RenderFlex overflow) và bong bóng hướng dẫn đè lên thanh so sánh điểm 5 lượt.",
+      "5. Tái cấu trúc giao diện phòng chờ (online_room_waiting_screen.dart)",
+      "6. Bổ sung tính năng Chat trong trận đấu Online (in_game_online_chat_wrapper.dart & hub_screen.dart)",
+      "7. Xóa hoàn toàn trò chơi Jenga (Rút Gỗ) khỏi hệ thống",
+      "8. Khắc phục lỗi và tối ưu trò Bắn Cung (archery_screen.dart)",
+      "9. Kiểm thử tự động"
+    ],
+    "apkFileName": "GGame-v2.32.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.32.0/GGame-v2.32.0.apk",
+    "fileSize": "71.8 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.32.0",
+      "timestamp": 1793274889372,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.26.0",
+    "buildNumber": 33,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cải Tiến Toàn Diện Bàn Cờ Tiêu Chuẩn 40 Ô, Hỗ Trợ Xoay Ngang, Hoạt Họa Di Chuyển Từng Bước, Icon Nhân Vật & Vá Lỗi Chơi Nhiều Người / Chơi Online Cờ Tỷ Phú",
+    "releaseDate": "2026-10-22",
+    "releaseNotes": [
+      "1. Cố định số lượng xúc xắc từ ngoài sảnh (GameModeScreen)",
+      "2. Mở rộng bàn cờ lên chuẩn 40 ô quốc tế & Hỗ trợ xoay ngang điện thoại (Landscape Orientation)",
+      "3. Hoạt họa quân cờ bước đi từ từ từng ô (Step-by-step Walking Animation)",
+      "4. Bổ sung Icon đại diện cho từng nhân vật & Đồng bộ hiển thị",
+      "5. Sửa lỗi tự chơi ở chế độ nhiều người (Pass & Play)",
+      "6. Sửa lỗi tự chơi ở chế độ Online & Mở khóa tính năng chơi Online"
+    ],
+    "apkFileName": "GGame-v2.26.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.26.0/GGame-v2.26.0.apk",
+    "fileSize": "68.3 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.26.0",
+      "timestamp": 1792672311904,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.25.0",
+    "buildNumber": 32,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Cải Tiến Toàn Diện Bàn Cờ Tiêu... & Khóa Quay Lại Khi Chơi O...",
+    "releaseDate": "2026-10-22",
+    "releaseNotes": [
+      "1. Cải Tiến Toàn Diện Bàn Cờ Tiêu Chuẩn 40 Ô, Hỗ Trợ Xoay Ngang, Hoạt Họa Di Chuyển Từng Bước, Icon Nhân Vật & Vá Lỗi Chơi Nhiều Người / Chơi Online Cờ Tỷ Phú",
+      "2. Khóa Quay Lại Khi Chơi Online, Nâng Cấp AI Cực Thông Minh & Cải Tiến Toàn Diện Cờ Cá Ngựa",
+      "3. Tính Năng Cấp Độ (Level & EXP) Tài Khoản, Thanh Level Dưới UID, Giới Hạn Cấp Độ Trong Shop & Thành Tựu Mốc Cấp Độ"
+    ],
+    "apkFileName": "GGame-v2.25.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.25.0/GGame-v2.25.0.apk",
+    "fileSize": "65.1 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.25.0",
+      "timestamp": 1792637902381,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.20.0",
+    "buildNumber": 31,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Cập Nhật 6 Tính Năng Mới: Tìm Kiếm Động, Sao Chép Mã Email Khôi Phục, Icon Máy Bay Giấy, Quản Lý Đeo Danh Hiệu / Thành Tựu, Lọc Admin Online & Nút Shop Nổi",
+    "releaseDate": "2026-10-18",
+    "releaseNotes": [
+      "1. Thanh tìm kiếm chính trang Hub - Ẩn/hiện nhãn phân loại theo tiêu điểm",
+      "2. Bỏ thông báo nổi hiển thị mã OTP & Thêm nút sao chép trong email khôi phục",
+      "3. Đổi biểu tượng gửi mã thành icon \"máy bay giấy\"",
+      "4. Sửa lỗi hiển thị và trang bị/đeo danh hiệu & thành tựu trong kho",
+      "5. Thêm nhãn \"Online\" trong tab User của Admin Role",
+      "6. Chuyển nút \"Shop\" xuống góc trái phía trên \"Đã chơi gần đây\" dạng nút động"
+    ],
+    "apkFileName": "GGame-v2.20.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.20.0/GGame-v2.20.0.apk",
+    "fileSize": "64.7 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.20.0",
+      "timestamp": 1792296675499,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.16.0",
+    "buildNumber": 30,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Cập Nhật 7 Tính Năng Mới, Phân Quyền Chat Khách, Quản Lý Tài Khoản & Biểu Tượng Chủ Phòng",
+    "releaseDate": "2026-10-17",
+    "releaseNotes": [
+      "1. Chuyển nút \"GG\" vương miện Admin thành nút cố định (settings_screen.dart)",
+      "2. Giới hạn tính năng chat đối với tài khoản khách (community_chat_screen.dart)",
+      "3. Khôi phục tài khoản trước đó khi Admin đăng xuất (firebase_service.dart, admin_screen.dart, hub_screen.dart)",
+      "4. Trạng thái tài khoản Nomal / Locked & Chặn đăng nhập tài khoản bị khóa (admin_screen.dart, firebase_service.dart)",
+      "5. Biểu tượng \"ngôi nhà\" đánh dấu chủ phòng trong phòng chờ (online_room_waiting_screen.dart, firebase_service.dart)",
+      "6. Chấm đỏ thông báo mục Log User khi có yêu cầu duyệt avatar (admin_screen.dart)",
+      "7. Nút \"icon thùng rác\" ở phía cuối mỗi tài khoản để xóa vĩnh viễn khỏi Database (admin_screen.dart, firebase_service.dart, main.dart)"
+    ],
+    "apkFileName": "GGame-v2.16.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.16.0/GGame-v2.16.0.apk",
+    "fileSize": "63.1 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.16.0",
+      "timestamp": 1792207422077,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.15.0",
+    "buildNumber": 29,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Nâng Cấp 10 Tính Năng Hệ Thống, Sắp Xếp Sảnh Lobby, Bảo Mật PIN Admin 6 Số & Quản Trị User",
+    "releaseDate": "2026-10-16",
+    "releaseNotes": [
+      "1. Sắp xếp thứ tự ưu tiên phòng trong danh sách \"Phòng đang tồn tại\"",
+      "2. Khắc phục lỗi không hiển thị bản thân trong phòng khi đăng xuất và đăng nhập lại",
+      "3. Đồng bộ nhãn \"PLAYER\" màu xám cho tài khoản khách",
+      "4. Tối ưu tương phản giao diện Sáng / Tối",
+      "5. Sắp xếp danh hiệu từ thấp đến cao",
+      "6. Nâng cấp mã PIN Admin thành cố định 6 chữ số",
+      "7. Xóa tài khoản người dùng bởi Admin & Tự động thoát ứng dụng",
+      "8. Hiển thị thời gian Online gần nhất trong tab User",
+      "9. Bộ lọc tìm kiếm và dọn dẹp tài khoản khách",
+      "10. Lọc sự kiện Đăng nhập / Đăng xuất trong Log User"
+    ],
+    "apkFileName": "GGame-v2.15.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.15.0/GGame-v2.15.0.apk",
+    "fileSize": "62.2 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.15.0",
+      "timestamp": 1792173068760,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.14.0",
+    "buildNumber": 28,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Nâng Cấp Hệ Thống Toàn Diện: Danh Hiệu Đa Phân Cấp, Thành Tựu Mở Rộng, Nhiệm Vụ Tuần & Chấm Đỏ Thông Báo",
+    "releaseDate": "2026-10-16",
+    "releaseNotes": [
+      "1. Sửa lỗi hiển thị sai tên và UID trong màn hình Quản Trị Viên (admin_screen.dart, firebase_service.dart)",
+      "2. Chuẩn hóa vai trò tài khoản thành Admin & Player (admin_screen.dart, firebase_service.dart)",
+      "3. Xóa bỏ phần chú thích gợi ý trên cùng của mục \"Quản lý trò chơi\" (admin_screen.dart)",
+      "4. Xóa bỏ mục \"Trang cá nhân\" trong phần Cài Đặt (settings_screen.dart)",
+      "5. Đổi tên nút \"Tất cả danh hiệu\" thành \"Danh hiệu\" & Bổ sung 50 danh hiệu mới phân cấp 5 bậc độ khó (achievement_service.dart, app_drawer.dart)",
+      "6. Đổi nút Hamburger trên thanh điều hướng chính thành Avatar người chơi & Chặn tính năng khi chưa đăng nhập (hub_screen.dart, app_drawer.dart)",
+      "7. Bổ sung 50 thành tựu mới, phân khu Chuỗi - Độc Quyền - Chiến Tích & Hiển thị phần thưởng trực quan (achievement_service.dart, app_drawer.dart, community_chat_screen.dart)",
+      "8. Đổi tab \"ALL\" thành \"Week\", bổ sung hệ thống Nhiệm Vụ Tuần & Cơ chế tự động Reset (economy_service.dart, quest_modal.dart)",
+      "9. Tái bố trí danh sách bạn bè xuống phía dưới nút \"Bạn bè\" trong phòng Chat (community_chat_screen.dart)",
+      "10. Bổ sung chấm đỏ thông báo (Red Dot Badge) trên toàn bộ hệ thống"
+    ],
+    "apkFileName": "GGame-v2.14.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.14.0/GGame-v2.14.0.apk",
+    "fileSize": "62.1 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.14.0",
+      "timestamp": 1792162088907,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.13.0",
+    "buildNumber": 27,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Khắc Phục Lỗi \"Chưa cài đặt được ứng dụng do gói có vẻ không hợp lệ\" Khi Cập Nhật Phía Người Dùng",
+    "releaseDate": "2026-10-15",
+    "releaseNotes": [
+      "1.  Sửa hiện tượng hạ cấp phiên bản ngầm .",
+      "2. Khi phát hành bản v2.12.0 với cơ chế không dùng split (hoặc Universal)",
+      "3. Chuẩn hóa versionCode trong android/app/build.gradle.kts: Nâng mức sàn phiên bản cơ sở lên tối thiểu 20000 + baseCode",
+      "4. Thêm cờ force-version-code-ignoring-abi=true vào android/gradle.properties",
+      "5. Cập nhật các chốt chặn kiểm tra trong"
+    ],
+    "apkFileName": "GGame-v2.13.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.13.0/GGame-v2.13.0.apk",
+    "fileSize": "61.6 MB",
+    "isLatest": false,
+    "isPublic": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.13.0",
+      "timestamp": 1792102504431,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.12.0",
+    "buildNumber": 26,
+    "type": "lớn",
+    "typeName": "Phiên Bản Hiện Tại (v2.12.0 Build 26)",
+    "title": "Cập Nhật GGame: Cải Tiến Tính Năng Tạo Mã Quà, Nâng Cấp Đặc Quyền Admin, Vá Lỗi Chat Cá Nhân Kỳ Thủ & Tối Ưu Danh Sách Người Dùng",
+    "releaseDate": "2026-10-15",
+    "releaseNotes": [
+      "1. Sửa tính năng tạo mã quà tặng (Gift Code Management)",
+      "2. Chỉnh sửa tính năng & đặc quyền tài khoản Admin",
+      "3. Khắc phục lỗi hội thoại ma Kỳ Thủ với 7 tin nhắn trong mục Chat Cá Nhân",
+      "4. Sửa lỗi danh sách người dùng hiển thị sai số lượng, lặp tài khoản & Bổ sung Modal chi tiết người dùng"
+    ],
+    "apkFileName": "GGame-v2.12.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.12.0/GGame-v2.12.0.apk",
+    "fileSize": "23.3 MB",
+    "isLatest": false,
+    "isPublic": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.12.0",
+      "timestamp": 1792100656710,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.12.0",
+    "buildNumber": 26,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Cải Tiến Tính Năng Tạo Mã Quà, Nâng Cấp Đặc Quyền Admin, Vá Lỗi Chat Cá Nhân \"Kỳ Thủ\" & Tối Ưu Danh Sách Người Dùng",
+    "releaseDate": "2026-10-15",
+    "releaseNotes": [
+      "1. Sửa tính năng tạo mã quà tặng (Gift Code Management)",
+      "2. Chỉnh sửa tính năng & đặc quyền tài khoản Admin",
+      "3. Khắc phục lỗi hội thoại ma \"Kỳ Thủ\" với 7 tin nhắn trong mục Chat Cá Nhân",
+      "4. Sửa lỗi danh sách người dùng hiển thị sai số lượng, lặp tài khoản & Bổ sung Modal chi tiết người dùng"
+    ],
+    "apkFileName": "GGame-v2.12.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.12.0/GGame-v2.12.0.apk",
+    "fileSize": "23.3 MB",
+    "isLatest": false,
+    "isPublic": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.12.0",
+      "timestamp": 1792085489750,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.11.0",
+    "buildNumber": 25,
+    "type": "lớn",
+    "typeName": "Phiên Bản Hiện Tại (v2.11.0 Build 25)",
+    "title": "Cập Nhật GGame v2.11.0",
+    "releaseDate": "2026-10-15",
+    "releaseNotes": [
+      "Nâng cấp cơ chế versionCode",
+      "Khắc phục hoàn toàn lỗi gói cập nhật không hợp lệ"
+    ],
+    "apkFileName": "GGame-v2.11.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.11.0/GGame-v2.11.0.apk",
+    "fileSize": "23.1 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.11.0",
+      "timestamp": 1792053072272,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.11.0",
+    "buildNumber": 25,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame v2.10.1",
+    "releaseDate": "2026-10-15",
+    "releaseNotes": [
+      "Cập nhật hoàn thiện phiên bản v2.10.1",
+      "Sửa lỗi hiển thị phiên bản sau cập nhật"
+    ],
+    "apkFileName": "GGame-v2.11.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.11.0/GGame-v2.11.0.apk",
+    "fileSize": "23.1 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.11.0",
+      "timestamp": 1792052573883,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.10.1",
+    "buildNumber": 24,
+    "type": "nhỏ",
+    "typeName": "Bản Cập Nhật Nhỏ",
+    "title": "Cập Nhật GGame: Tối Ưu Giao Diện Chọn Mục & Chuẩn Hóa Giao Diện Cài Đặt",
+    "releaseDate": "2026-10-15",
+    "releaseNotes": [
+      "1. Tối Ưu Giao Diện Chọn Mục Sys, Shop Lưới 3 Cột, Chọn Số Lượng Mua & Chuẩn Hóa Cài Đặt Dọn Dẹp",
+      "2. Chuẩn Hóa Giao Diện Cài Đặt Dọn Dẹp, Nâng Cấp Nút Tải Nội Dung & Khắc Phục Thoát Tiến Trình Update App",
+      "3. Căn Chỉnh Giao Diện So Sánh 2 Đoạn Văn Ngang Hàng & Khắc Phục Nút \"Áp Dụng Vào Ghi Chú\""
+    ],
+    "apkFileName": "GGame-v2.10.1.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.10.1/GGame-v2.10.1.apk",
+    "fileSize": "22.8 MB",
+    "isLatest": false,
+    "isPublic": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.10.1",
+      "timestamp": 1792050945421,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.10.0",
+    "buildNumber": 23,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Sửa lỗi tràn viền trong & Cấu hình lại publish-split-c",
+    "releaseDate": "2026-10-15",
+    "releaseNotes": [
+      "1. Tối Ưu Giao Diện Chọn Mục Sys",
+      "2. Shop Lưới 3 Cột, Chọn Số Lượng Mua",
+      "3. Chuẩn Hóa Cài Đặt Dọn Dẹp"
+    ],
+    "apkFileName": "GGame-v2.10.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.10.0/GGame-v2.10.0.apk",
+    "fileSize": "22.8 MB",
+    "isLatest": false,
+    "isPublic": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.10.0",
+      "timestamp": 1792031779629,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.9.0",
+    "buildNumber": 22,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Tối ưu file APK gốc theo & Nâng cấp toàn diện cơ chế",
+    "releaseDate": "2026-10-15",
+    "releaseNotes": [
+      "1. Tối ưu file APK gốc theo kiến trúc vi xử lý (--split-per-abi)",
+      "2. Nâng cấp toàn diện cơ chế biên dịch trong scripts/upload_and_broadcast_update.js và scripts/update_dashboard_server.js sang chế độ flutter build apk --release --split-per-abi.",
+      "3. Ưu tiên xuất bản gói cài đặt app-arm64-v8a-release.apk tối ưu riêng cho dòng chip 64-bit phổ biến trên hầu hết các điện thoại Android hiện nay.",
+      "4. Dung lượng gói cài đặt APK giảm ngoạn mục từ 63.8 MB xuống chỉ còn 22.8 MB (giảm hơn 64% dung lượng tải về, tốc độ cập nhật nhanh gấp 3 lần).",
+      "5. Trong cơ chế cập nhật USB (update_dashboard_server.js): Tự động nhận diện kiến trúc CPU thiết bị (ro.product.cpu.abi) để tự động nạp đúng bản APK tương thích tối ưu nhất cho từng máy.",
+      "6. Cơ chế tự động dọn sạch file APK cũ trong máy (MainActivity.kt, app_update_service.dart)",
+      "7. Thêm mục \"Bộ Nhớ & Dữ Liệu\" trong màn hình Cài Đặt (settings_screen.dart)",
+      "8. Bổ sung khối cài đặt \"BỘ NHỚ & DỮ LIỆU\" với chức năng *\"Dọn dẹp bản cài cũ & Bộ nhớ đệm\"*.",
+      "9. Trang bị nút bấm \"DỌN DẸP\" cho phép người chơi chủ động giải phóng bộ nhớ thủ công bất cứ lúc nào, hiển thị thông báo SnackBar báo cáo chính xác số MB dung lượng đã được dọn sạch."
+    ],
+    "apkFileName": "GGame-v2.9.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.9.0/GGame-v2.9.0.apk",
+    "fileSize": "22.8 MB",
+    "isLatest": false,
+    "isPublic": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.9.0",
+      "timestamp": 1792027218545,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.8.5",
+    "buildNumber": 21,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Sửa lỗi không dùng được & Nâng cấp toàn diện Hồ Sơ,",
+    "releaseDate": "2026-10-15",
+    "releaseNotes": [
+      "1. Sửa lỗi không dùng được tính năng cập nhật & cài đặt qua USB (UPDATE_APP.bat, scripts/update_dashboard_server.js)",
+      "2. Nâng cấp toàn diện Hồ Sơ, Chat, Nhiệm Vụ, Shop, Danh Hiệu, Sắp Xếp Trang Chính & Xem Sơ Bộ Người Chơi",
+      "3. Nâng cấp Tiến Độ Nhiệm Vụ Daily, Vá Lỗi Hiển Thị Shop/Nhiệm Vụ, Logic Kết Bạn, Bạn Bè Online, Chat Đa Năng & Kho Tất Cả Danh Hiệu Dạng Icon"
+    ],
+    "apkFileName": "GGame-v2.8.5.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.8.5/GGame-v2.8.5.apk",
+    "fileSize": "60.8 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.8.5",
+      "timestamp": 1792024680274,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.8.0",
+    "buildNumber": 20,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Tinh chỉnh giao diện Dark & Bổ sung nút Dừng PORTAL, Hệ",
+    "releaseDate": "2026-10-14",
+    "releaseNotes": [
+      "1. Tinh chỉnh giao diện Dark Mode (Xanh dương nhạt), Tái thiết kế Light Mode (Xanh nhạt & Hồng pastel) & Chuẩn hóa thông báo cập nhật Chat",
+      "2. Bổ sung nút Dừng PORTAL, Hệ thống Bạn bè & Chat nhanh, Nâng cấp Quản lý Trò chơi Admin và Khung Căn chỉnh Cắt Avatar",
+      "3. Sửa lỗi không dùng được tính năng cập nhật & cài đặt qua USB (UPDATE_APP.bat, scripts/update_dashboard_server.js)"
+    ],
+    "apkFileName": "GGame-v2.8.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.8.0/GGame-v2.8.0.apk",
+    "fileSize": "60.5 MB",
+    "isLatest": false,
+    "isPublic": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.8.0",
+      "timestamp": 1792002985546,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.6.2",
+    "buildNumber": 19,
+    "type": "nhỏ",
+    "typeName": "Bản Cập Nhật Nhỏ",
+    "title": "Cập Nhật GGame: Nâng cấp quản lý đa thiết & Khắc phục lỗi tê liệt tương",
+    "releaseDate": "2026-10-13",
+    "releaseNotes": [
+      "1. Nâng cấp quản lý đa thiết bị USB & máy ảo và giao diện chọn cập nhật linh hoạt",
+      "2. Khắc phục lỗi tê liệt tương tác giao diện và tối ưu nút Tự Sửa Lỗi & Tự Động Thoát Tiết Kiệm Tài Nguyên",
+      "3. Khắc phục triệt để lỗi khoảng trắng lớn khi trả lời tin nhắn của người dùng khác trong khung Chat"
+    ],
+    "apkFileName": "GGame-v2.6.2.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.6.2/GGame-v2.6.2.apk",
+    "fileSize": "59.8 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.6.2",
+      "timestamp": 1791925685514,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.6.0",
+    "buildNumber": 17,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Khắc phục lỗi tin nhắn & Nâng cấp quản lý đa thiết",
+    "releaseDate": "2026-10-13",
+    "releaseNotes": [
+      "1. Khắc phục lỗi tin nhắn thông báo cập nhật trong Chat Hệ Thống không hiển thị 2 nút \"Cập nhật ngay\" và \"Chi tiết phiên bản\"",
+      "2. Nâng cấp quản lý đa thiết bị USB & máy ảo và giao diện chọn cập nhật linh hoạt",
+      "3. Khắc phục lỗi tê liệt tương tác giao diện và tối ưu nút Tự Sửa Lỗi & Tự Động Thoát Tiết Kiệm Tài Nguyên"
+    ],
+    "apkFileName": "GGame-v2.6.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.6.0/GGame-v2.6.0.apk",
+    "fileSize": "59.8 MB",
+    "isLatest": false,
+    "isPublic": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.6.0",
+      "timestamp": 1791908830611,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.5.0",
+    "buildNumber": 16,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Khắc phục lỗi Thông báo & Khắc phục phát hiện sai số",
+    "releaseDate": "2026-10-13",
+    "releaseNotes": [
+      "1. Khắc phục lỗi Thông báo Chat Hệ Thống & Tải APK / Tự động Cập nhật trên Web Portal",
+      "2. Khắc phục phát hiện sai số lượng thiết bị USB & Nút cập nhật trong Chat Hệ Thống",
+      "3. Khắc phục triệt để lỗi cập nhật không dây hoàn tất nhưng app vẫn hiển thị phiên bản cũ"
+    ],
+    "apkFileName": "GGame-v2.5.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.5.0/GGame-v2.5.0.apk",
+    "fileSize": "59.8 MB",
+    "isLatest": false,
+    "isPublic": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.5.0",
+      "timestamp": 1791896631406,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.4.1",
+    "buildNumber": 15,
+    "type": "nhỏ",
+    "typeName": "Bản Cập Nhật Nhỏ",
+    "title": "Cập Nhật GGame v2.4.1: Khắc Phục Triệt Để Cập Nhật Không Dây & Kiểm Thử",
+    "releaseDate": "2026-10-13",
+    "releaseNotes": [
+      "1. Khắc phục triệt để lỗi cập nhật không dây (OTA): Biên dịch lại APK chuẩn phiên bản v2.4.1 (Build 15), loại bỏ hoàn toàn tình trạng tái sử dụng APK cũ khi phát hành.",
+      "2. Tự động kiểm tra versionName & versionCode thực tế trong APK trước và sau khi build, đảm bảo 100% file tải về đúng phiên bản mới nhất.",
+      "3. Nâng cấp trình cài đặt Android: Tự động cấp quyền đọc URI cho mọi tiến trình cài đặt (tối ưu đặc thù Xiaomi MIUI/HyperOS và Samsung), bổ sung nút Mở lại trình cài đặt ngay trong app.",
+      "4. Tự động cập nhật số phiên bản hiển thị trên giao diện và thanh menu ngay sau khi người dùng cài đặt xong."
+    ],
+    "apkFileName": "GGame-v2.4.1.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.4.1/GGame-v2.4.1.apk",
+    "fileSize": "59.8 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.4.1",
+      "timestamp": 1791893272636,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.4.0",
+    "buildNumber": 14,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Thông báo cập nhật phiên & Tách nút phát hành trên",
+    "releaseDate": "2026-10-13",
+    "releaseNotes": [
+      "1. Thông báo cập nhật phiên bản mới ra bên ngoài app (System Notification)",
+      "2. Tách nút phát hành trên GGame Update Portal thành 2 chế độ",
+      "3. Các tệp đã chỉnh sửa & Kiểm thử"
+    ],
+    "apkFileName": "GGame-v2.4.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.4.0/GGame-v2.4.0.apk",
+    "fileSize": "22.5 MB",
+    "isLatest": false,
+    "isPublic": true,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.4.0",
+      "timestamp": 1791879092509,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.3.0",
+    "buildNumber": 13,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: GGame Web Update Portal & Cải tiến quy trình phát hành v2.3.0",
+    "releaseDate": "2026-10-13",
+    "releaseNotes": [
+      "1. GGame Web Update Portal",
+      "2. Cải tiến quy trình phát hành",
+      "3. Đảm bảo tính năng OTA cập nhật tự động trong App điện thoại"
+    ],
+    "apkFileName": "GGame-v2.3.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.3.0/GGame-v2.3.0.apk",
+    "fileSize": "22.4 MB",
+    "isLatest": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.3.0",
+      "timestamp": 1791868325652,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.2.0",
+    "buildNumber": 12,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cập Nhật GGame: Tinh chỉnh Tin Nhắn Cá Nhân & Nâng cấp Giao diện Menu v2.1.0",
+    "releaseDate": "2026-10-13",
+    "releaseNotes": [
+      "1. Tinh chỉnh Tin Nhắn Cá Nhân với Hệ Thống",
+      "2. Nâng cấp Giao diện Menu Hamburger",
+      "3. Bổ sung Tab \"Log User\" & Xét Duyệt Avatar cho Admin"
+    ],
+    "apkFileName": "GGame-v2.2.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.2.0/GGame-v2.2.0.apk",
+    "fileSize": "22.4 MB",
+    "isLatest": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.2.0",
+      "timestamp": 1791854841351,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.1.0",
+    "buildNumber": 11,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Nâng Cấp Bộ Nhận Diện Thương Hiệu \"GGAME\", Cải Tiến Chat Toàn Diện (Thả Icon, Trả Lời Tin Nhắn, Xóa Cuộc Trò Chuyện) & Tối Ưu Nút \"Vào Lại\" v2.1.0",
+    "releaseDate": "2026-10-12",
+    "releaseNotes": [
+      "Cập nhật nhận diện thương hiệu & Logo mới: Thay thế toàn bộ logo ứng dụng và web cập nhật bằng biểu tượng khiên lục giác GGame vương miện 2 màu (Xanh hải quân & Bạc sáng) từ bản thiết kế mới.",
+      "Tái tạo toàn bộ bộ icon launcher Android: Tạo và cập nhật đầy đủ các bộ mipmap icon chuẩn Android (mdpi, hdpi, xhdpi, xxhdpi, xxxhdpi) trong android/app/src/main/res/ đảm bảo hiển thị sắc nét trên mọi độ phân giải màn hình.",
+      "Khắc phục lỗi viền tin nhắn chat quá dài: Thay thế container giãn nở cưỡng bức bằng bố cục Wrap linh hoạt và giới hạn độ rộng tối đa 78% màn hình.",
+      "Thêm tính năng thả biểu tượng cảm xúc (Reactions): Người dùng có thể nhấn giữ tin nhắn bất kỳ để mở thanh reaction với 6 biểu tượng (❤️, 👍, 😂, 😮, 😢, 🔥).",
+      "Thêm tính năng trả lời tin nhắn (Quote Reply): Cho phép trích dẫn tin nhắn bất kỳ để trả lời.",
+      "Tính năng xóa cuộc trò chuyện cá nhân: Trong danh sách Chat Cá Nhân, người dùng có thể nhấn giữ vào một cuộc trò chuyện hoặc bấm nút xóa trên thanh AppBar của phòng chat để chọn \"Xóa cuộc trò chuyện\" với hộp thoại xác nhận an toàn, xóa sạch tin nhắn trong bộ nhớ và Firebase.",
+      "Khắc phục lỗi khoảng trắng lớn khi trả lời tin nhắn: Tái cấu trúc widget _ChatBubble, thay thế bố cục giãn cách bằng Row(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.end) co khít nội dung tin nhắn và thời gian, định vị tên người gửi ở đỉnh và khối trích dẫn replyTo viền vàng gold sang trọng, loại bỏ hoàn toàn khoảng trống thừa ở đáy bong bóng.",
+      "Hiển thị sáng và số tin nhắn chưa đọc trong Chat Cá Nhân: Tích hợp bộ đếm unreadCount và stream privateConversationsStream trong FirebaseService.",
+      "Khắc phục lỗi hiển thị Web GGame Update: Khử hoàn toàn lỗi đúp bản ghi v1.3.1 trong kho lưu trữ, bổ sung cơ chế deduplicate tự động theo version + buildNumber trên giao diện web app.js, đồng thời rà soát và bổ sung toàn bộ dấu tiếng Việt chuẩn xác cho tất cả các phiên bản trước đây.",
+      "Tự động tóm tắt và xác nhận duyệt cập nhật Web qua Terminal: Nâng cấp script upload_and_broadcast_update.js, tự động đọc và trích xuất giai đoạn mới nhất cùng các bản vá lỗi từ ABOUT.md.",
+      "Tối ưu nút \"Vào lại\": Đổi nút \"Vào lại phòng\" trên thanh AppBar HubScreen thành \"Vào lại\", thay icon thành mũi tên xoay chiều (Icons.sync_rounded) gọn gàng và thẩm mỹ."
+    ],
+    "apkFileName": "GGame-v2.1.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.1.0/GGame-v2.1.0.apk",
+    "fileSize": "22.2 MB",
+    "isLatest": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 2.1.0",
+      "timestamp": 1791828356073,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "2.0.0",
+    "buildNumber": 10,
+    "type": "lớn",
+    "typeName": "Bản Cập Nhật Lớn (Nâng Cấp Toàn Diện)",
+    "title": "Bản Cập Nhật GGAME v2.0.0 - Logo Mới, Tối Ưu Chat & Nút Vào Lại",
+    "releaseDate": "2026-10-13",
+    "releaseNotes": [
+      "Đổi logo nhận diện mới trên app và web, đổi tên app thành 'GGAME'",
+      "Sửa lỗi viền tin nhắn chat bị thừa quá dài, tự co giãn theo nội dung",
+      "Thêm tính năng thả icon cảm xúc (6 emoji) vào tin nhắn",
+      "Thêm tính năng trả lời tin nhắn kèm trích dẫn nội dung",
+      "Nhấn giữ để xóa cuộc trò chuyện trong chat cá nhân",
+      "Đổi nút 'Vào lại phòng' thành 'Vào lại' kèm icon mũi tên xoay chiều"
+    ],
+    "apkFileName": "GGame-v2.0.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v2.0.0/GGame-v2.0.0.apk",
+    "fileSize": "22.2 MB",
+    "isLatest": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản GGAME 2.0.0",
+      "timestamp": 1791825311056,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "chat_reactions",
+        "chat_reply",
+        "delete_conversation"
+      ]
+    }
+  },
+  {
+    "version": "1.3.1",
+    "buildNumber": 7,
+    "type": "nhỏ",
+    "typeName": "Bản Cập Nhật Nhỏ (Vá Lỗi & Hoàn Thiện)",
+    "title": "Bản Cập Nhật GGAME v1.3.1 - Hoàn Thiện Mọi Tính Năng",
+    "releaseDate": "2026-10-12",
+    "releaseNotes": [
+      "Sửa biểu đồ tròn 11 màu riêng biệt trong thống kê thành tích",
+      "Hiển thị thông báo Chiến Thắng và Thất Bại phân định trong đấu online",
+      "Tách riêng nút Thành tựu và Danh hiệu trên trang cá nhân",
+      "Tinh chỉnh nút 'Rời' phòng chờ với icon cửa mở nổi bật",
+      "Xóa nút GG vương miện trên thanh điều hướng Hamburger",
+      "Khắc phục triệt để cập nhật ảo & Hỗ trợ OTA không dây khác mạng (Catbox Cloud)"
+    ],
+    "apkFileName": "GGame-v1.3.1.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v1.3.1/GGame-v1.3.1.apk",
+    "fileSize": "21.1 MB",
+    "isLatest": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 1.3.1",
+      "timestamp": 1791821953032,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "1.3.0",
+    "buildNumber": 6,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Bổ Sung Tính Năng & Chế Độ Mới v1.3.0",
+    "releaseDate": "2026-10-12",
+    "releaseNotes": [
+      "Cập nhật phiên bản mới v1.3.0 với nhiều cải tiến",
+      "Tối ưu hóa thuật toán AI đối kháng thông minh hơn",
+      "Cải tiến giao diện sảnh chờ và kết nối mạng mượt mà"
+    ],
+    "apkFileName": "GGame-v1.3.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v1.3.0/GGame-v1.3.0.apk",
+    "fileSize": "21.1 MB",
+    "isLatest": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 1.3.0",
+      "timestamp": 1791819750612,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "1.2.0",
+    "buildNumber": 5,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Cải Tiến Hiệu Năng & Kết Nối v1.2.0",
+    "releaseDate": "2026-10-12",
+    "releaseNotes": [
+      "Cải tiến hiệu năng kết nối phòng đấu thời gian thực",
+      "Tối ưu hóa thời gian đồng bộ nước đi và hạn chế độ trễ",
+      "Bổ sung hệ thống khôi phục phiên phòng khi mất kết nối tạm thời"
+    ],
+    "apkFileName": "GGame-v1.2.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v1.2.0/GGame-v1.2.0.apk",
+    "fileSize": "21.1 MB",
+    "isLatest": false,
+    "isPatchOnly": false,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 1.2.0",
+      "timestamp": 1791816558092,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "1.1.2",
+    "buildNumber": 4,
+    "type": "nhỏ",
+    "typeName": "Bản Cập Nhật Nhỏ",
+    "title": "Cập Nhật Giao Diện & Tối Ưu Trải Nghiệm v1.1.2",
+    "releaseDate": "2026-10-12",
+    "releaseNotes": [
+      "Tối ưu giao diện và trải nghiệm không dây v1.1.2",
+      "Sửa các lỗi hiển thị và đồng bộ dữ liệu tức thì",
+      "Áp dụng trực tiếp vào ứng dụng mà không cần cài lại từ đầu"
+    ],
+    "apkFileName": "GGame-v1.1.2.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v1.1.2/GGame-v1.1.2.apk",
+    "fileSize": "21.1 MB",
+    "isLatest": false,
+    "isPatchOnly": true,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 1.1.2",
+      "timestamp": 1791815359141,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "1.1.1",
+    "buildNumber": 3,
+    "type": "nhỏ",
+    "typeName": "Bản Cập Nhật Nhỏ",
+    "title": "Tinh Chỉnh Giao Diện Menu & Cài Đặt v1.1.1",
+    "releaseDate": "2026-10-12",
+    "releaseNotes": [
+      "Tối ưu giao diện và trải nghiệm không dây v1.1.1",
+      "Sửa các lỗi hiển thị và đồng bộ dữ liệu tức thì",
+      "Áp dụng trực tiếp vào ứng dụng mà không cần cài lại từ đầu"
+    ],
+    "apkFileName": "GGame-v1.1.1.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v1.1.1/GGame-v1.1.1.apk",
+    "fileSize": "21.1 MB",
+    "isLatest": false,
+    "isPatchOnly": true,
+    "patchData": {
+      "announcement": "Đã cập nhật lên phiên bản 1.1.1",
+      "timestamp": 1791811345899,
+      "featuresEnabled": [
+        "all_games",
+        "online_lobby",
+        "private_chat"
+      ]
+    }
+  },
+  {
+    "version": "1.1.0",
+    "buildNumber": 2,
+    "type": "vừa",
+    "typeName": "Bản Cập Nhật Vừa",
+    "title": "Hoàn Thiện 11 Trò Chơi Bàn Cờ Đỉnh Cao & Đấu Online",
+    "releaseDate": "2026-10-10",
+    "releaseNotes": [
+      "Bổ sung trọn bộ 11 trò chơi bàn cờ kinh điển: Cờ Vua, Cờ Tướng, Cờ Vây, Cờ Ca-rô, Cờ Cá Ngựa, Cờ Tỷ Phú, Ô Ăn Quan, Cờ Thú, v.v.",
+      "Tích hợp hệ thống Online Lobby và Thách đấu thời gian thực qua Firebase",
+      "Hệ thống Chat Cộng Đồng & Chat Cá Nhân tự động",
+      "Cải tiến hiệu năng và giao diện Dark Gold sang trọng"
+    ],
+    "apkFileName": "GGame-v1.1.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/ggame-updates/releases/download/v1.1.0/GGame-v1.1.0.apk",
+    "fileSize": "22.1 MB",
+    "isLatest": false,
+    "isPatchOnly": false
+  },
+  {
+    "version": "1.0.1",
+    "buildNumber": 1,
+    "type": "nhỏ",
+    "typeName": "Bản Cập Nhật Nhỏ",
+    "title": "Tối Ưu Giao Diện & Sửa Lỗi Hiển Thị",
+    "releaseDate": "2026-10-05",
+    "releaseNotes": [
+      "Sửa lỗi rung màn hình và độ trễ khi lật thẻ Memory Flip",
+      "Tối ưu kích thước quân cờ trên các dòng máy màn hình nhỏ",
+      "Bổ sung âm thanh di chuyển quân cờ và hiệu ứng chiến thắng"
+    ],
+    "apkFileName": "GGame-v1.0.1.apk",
+    "downloadUrl": "downloads/GGame-v1.0.1.apk",
+    "fileSize": "21.8 MB",
+    "isLatest": false,
+    "isPatchOnly": true
+  },
+  {
+    "version": "1.0.0",
+    "buildNumber": 1,
+    "type": "lớn",
+    "typeName": "Bản Cập Nhật Lớn",
+    "title": "Phát Hành Phiên Bản Khởi Động GGame",
+    "releaseDate": "2026-09-28",
+    "releaseNotes": [
+      "Phiên bản đầu tiên của GGame - Trung tâm trò chơi bàn cờ",
+      "Hỗ trợ chế độ Chơi Đơn với Bot AI nhiều cấp độ khó",
+      "Hỗ trợ 2 người chơi trên cùng một thiết bị (Pass & Play)"
+    ],
+    "apkFileName": "GGame-v1.0.0.apk",
+    "downloadUrl": "downloads/GGame-v1.0.0.apk",
+    "fileSize": "21.5 MB",
+    "isLatest": false,
+    "isPatchOnly": false
+  }
+]
