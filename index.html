@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GGame Update Portal — Kho Phiên Bản Chính Thức</title>
+  <meta name="description" content="Trang cập nhật chính thức của GGame cho Android. Tải nhanh APK mới nhất, cập nhật OTA trực tiếp trong app và tra cứu lịch sử phát hành.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="logo.png" alt="GGame Logo" class="brand-logo">
+        <div>
+          <div class="brand-name">GGame</div>
+          <div class="brand-sub">Update Portal &amp; Release Archive</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <input id="search-input" class="search-input" type="search" placeholder="Tìm phiên bản / thay đổi...">
+        <a href="#install-guide" class="btn btn-ghost">Hướng dẫn</a>
+        <a href="https://github.com/Hoangbui000/ggame-updates/releases" target="_blank" rel="noopener" class="btn btn-ghost">GitHub Releases</a>
+      </div>
+    </header>
+
+    <section class="hero-card" id="latest-card">
+      <div class="hero-badges">
+        <span class="pill pill-accent">PHIÊN BẢN MỚI NHẤT</span>
+        <span class="pill" id="latest-type">Release</span>
+        <span class="pill" id="latest-date">-</span>
+        <span class="pill" id="latest-size">APK</span>
+      </div>
+      <h1 id="latest-title">GGame</h1>
+      <p id="latest-desc" class="muted">Đang tải thông tin phiên bản...</p>
+      <ul id="latest-notes" class="notes-list"></ul>
+
+      <div class="cta-row">
+        <a id="download-apk-btn" href="download-latest" download="GGame-latest.apk" class="btn btn-primary">
+          Tải cho Android (APK)
+        </a>
+        <a id="open-app-btn" href="ggame://update" class="btn btn-secondary">
+          Mở GGame &amp; Cập nhật OTA
+        </a>
+        <button id="copy-portal-btn" class="btn btn-ghost" type="button">
+          Sao chép link trang
+        </button>
+      </div>
+      <p class="muted" style="margin-top: 2px; font-size: 13px;">
+        <strong>Lần đầu cài GGame?</strong> Tải bản cài đặt bằng nút <em>Tải cho Android (APK)</em>.
+        <strong>Đã cài từ trước?</strong> Bấm <em>Mở GGame &amp; Cập nhật OTA</em> để app tự tải và nâng cấp trực tiếp.
+      </p>
+    </section>
+
+    <section class="catalog-section">
+      <div class="section-head">
+        <h2>Lịch sử phát hành</h2>
+        <div class="filter-row">
+          <button class="filter-btn active" data-filter="all" type="button">Tất cả</button>
+          <button class="filter-btn" data-filter="major" type="button">Bản lớn</button>
+          <button class="filter-btn" data-filter="minor" type="button">Bản vừa</button>
+          <button class="filter-btn" data-filter="patch" type="button">Bản nhỏ</button>
+        </div>
+      </div>
+      <div id="versions-grid" class="versions-grid"></div>
+    </section>
+
+    <section class="guide-section" id="install-guide">
+      <h2>Hướng dẫn cài đặt &amp; cập nhật trên Android</h2>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <div class="step">1</div>
+          <div>
+            <h3>Cập nhật OTA trong App</h3>
+            <p>Bấm <strong>"Mở GGame &amp; Cập nhật OTA"</strong> hoặc kiểm tra thông báo cập nhật ngay trong GGame để tải và cài đè tự động.</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <div class="step">2</div>
+          <div>
+            <h3>Tải APK trực tiếp</h3>
+            <p>Bấm <strong>"Tải cho Android (APK)"</strong>, mở file <code>GGame-vX.Y.Z.apk</code> vừa tải trong thanh thông báo / Tệp tin và chọn <strong>Cập nhật</strong>.</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <div class="step">3</div>
+          <div>
+            <h3>Cấp quyền trên Android</h3>
+            <p>Nếu hệ thống hỏi quyền cài đặt, bật <strong>"Cho phép từ nguồn này"</strong> cho GGame hoặc trình duyệt. Tài khoản, xu và lịch sử đấu được giữ nguyên 100%.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
